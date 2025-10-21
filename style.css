@@ -1,0 +1,164 @@
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    background: #222;
+    color: #fff;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+    image-rendering: pixelated;
+}
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#auth-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#auth-tabs button {
+    flex: 1;
+}
+
+#auth-tabs button.active {
+    background: #4f46e5;
+    color: white;
+}
+
+.auth-form .pixel-input {
+    position: relative;
+}
+
+.auth-form .pixel-input input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.error-message {
+    color: #ff4444;
+    font-size: 0.8rem;
+    margin-top: 5px;
+}
+
+.menu-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.menu-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+}
+
+.weather-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.weather-options div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Chrome offline screen inspired design */
+.container {
+max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: none;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: normal;
+}
+
+button, input, select {
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    padding: 8px 12px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+button {
+    background: #f1f1f1;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e1e1e1;
+}
+
+/* Game canvas */
+#game-canvas {
+    width: 100%;
+    height: 150px;
+    background: white;
+    border: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+/* Simple dinosaur */
+.dino {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background: #333;
+    bottom: 0;
+}
+
+/* Simple obstacles */
+.obstacle {
+    position: absolute;
+    width: 20px;
+    height: 40px;
+    background: #555;
+    bottom: 0;
+}
+
+/* Score display */
+#score-display {
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* Error message */
+.error {
+    color: #d32f2f;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        margin: 20px;
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 20px;
+    }
+}
